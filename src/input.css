@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+@plugin "daisyui" {
+    themes: light --default;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+}
