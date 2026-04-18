@@ -76,6 +76,9 @@ btnLogin.addEventListener("click", async (e) => {
     } else {
       triggerAlert("alert-login-success");
       localStorage.setItem("user_session", JSON.stringify(data));
+      setTimeout(() => {
+        restoreBtnState();
+      }, 3500);
 
       setTimeout(() => {
         window.location.href = "dashboard.html";
